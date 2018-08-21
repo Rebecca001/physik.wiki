@@ -1,1 +1,1 @@
-Welcome to the physik wiki!
+Katalog zu Physik
