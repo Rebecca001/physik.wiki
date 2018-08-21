@@ -1,7 +1,7 @@
 # Struktur der Materie<p>
 ***
 
-### Bausteine der Atome und der Atomkerne:<p>
+### [Atombausteine und Atomkerne](https://github.com/Rebecca001/physik/wiki/Bausteine-der-Atome-und-der-Atomkerne):<p>
 <li>Proton, Neutron, Elektron<br>
 <li>Masse und Ladung der Teilchen<br>
 <li>Elementarladung<br>
