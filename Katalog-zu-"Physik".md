@@ -3,7 +3,7 @@
 [Mechanik](https://github.com/Rebecca001/physik/wiki/Mechanik)<br>
 [Struktur der Materie](https://github.com/Rebecca001/physik/wiki/Struktur-der-Materie)<br>
 [Wärmelehre](https://github.com/Rebecca001/physik/wiki/W%C3%A4rmelehre)<br>
-Elektrizitätslehre<br>
+[Elektrizitätslehre](https://github.com/Rebecca001/physik/wiki/Elektrizit%C3%A4tslehre)<br>
 Schwingungen und Wellen<br>
 Optik<br>
 Ionisierende Strahlung<br>
